@@ -20,7 +20,7 @@
 ```yaml
 samuelliquid21@fedora
 ---------------------
-OS       : Fedora Linux / Arch Linux
+OS       : Fedora / Arch / Void Linux
 WM       : Hyprland & Niri (Wayland Ricing)
 Shell    : Zsh
 Terminal : Kitty / Alacritty
@@ -38,6 +38,7 @@ Status   : Grinding code, ricing setups & building new stuff
       <b>Linux & Ricing</b><br/><br/>
       <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
       <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
+      <img src="https://img.shields.io/badge/Void_Linux-478061?style=flat-square&logo=voidlinux&logoColor=white" />
       <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
       <img src="https://img.shields.io/badge/Niri-7AA2F7?style=flat-square&logo=wayland&logoColor=white" />
       <img src="https://img.shields.io/badge/Zsh-F15A24?style=flat-square&logo=zsh&logoColor=white" />
