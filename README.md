@@ -2,14 +2,14 @@
 
 <!-- Typing SVG Header -->
 <a href="https://github.com/samuelliquid21">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=samuelliquid21%40fedora:~%24+whoami;Linux+Ricing+%7C+Cybersecurity+%7C+Coding;Hyprland+%2B+Fedora+%2B+Terminal+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&lines=samuelliquid21%40fedora:~%24+whoami;Linux+Ricing+(Hyprland+%2B+Niri)+%7C+Cyber+%7C+Coding;Building+Ideas+%26+Exploring+the+Terminal" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-samuelliquid21-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7)](https://github.com/samuelliquid21)
 [![OS](https://img.shields.io/badge/OS-Fedora_Linux-1a1b26?style=for-the-badge&logo=fedora&logoColor=7aa2f7)](https://fedoraproject.org/)
-[![WM](https://img.shields.io/badge/WM-Hyprland-1a1b26?style=for-the-badge&logo=hyprland&logoColor=7dcfff)](https://hyprland.org/)
+[![WM](https://img.shields.io/badge/WM-Hyprland_%7C_Niri-1a1b26?style=for-the-badge&logo=hyprland&logoColor=7dcfff)](https://hyprland.org/)
 
 </div>
 
@@ -20,12 +20,12 @@
 ```yaml
 samuelliquid21@fedora
 ---------------------
-OS       : Fedora Linux (Wayland)
-WM       : Hyprland (Custom Rice)
+OS       : Fedora Linux / Arch Linux
+WM       : Hyprland & Niri (Wayland Ricing)
 Shell    : Zsh
 Terminal : Kitty / Alacritty
-Focus    : Linux Ricing, Cybersecurity, Software Development
-Status   : Exploring the terminal, breaking & securing things
+Focus    : Linux Ricing, Cybersecurity, Coding & Innovation
+Status   : Grinding code, ricing setups & building new stuff
 ```
 
 ---
@@ -37,8 +37,9 @@ Status   : Exploring the terminal, breaking & securing things
     <td align="center" width="33%">
       <b>Linux & Ricing</b><br/><br/>
       <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
       <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
+      <img src="https://img.shields.io/badge/Niri-7AA2F7?style=flat-square&logo=wayland&logoColor=white" />
       <img src="https://img.shields.io/badge/Zsh-F15A24?style=flat-square&logo=zsh&logoColor=white" />
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
     </td>
