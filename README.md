@@ -82,6 +82,12 @@ Status   : Grinding code, ricing setups & building new stuff
 - **[CyDev-OS](https://github.com/samuelliquid21/CyDev-OS)** — Customized Linux distribution for Cybersecurity, Networking, and Development based on Fedora Workstation.
 - **[CyberSecurity-ServerTesting](https://github.com/samuelliquid21/CyberSecurity-ServerTesting)** — Server security testing, hardening, and backup project.
 
+### `>_ currently_exploring`
+
+- **Ricing & Wayland:** Hyprland, Niri (scrollable tiling), Waybar, Zsh
+- **Distros:** Fedora, Arch Linux, Void Linux
+- **Cyber & Dev:** Security hardening, automation scripts, and building new tools
+
 ---
 
 <div align="center">
