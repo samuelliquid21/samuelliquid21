@@ -77,6 +77,13 @@ Status   : Grinding code, ricing setups & building new stuff
 
 ---
 
+### `>_ featured_projects`
+
+- **[CyDev-OS](https://github.com/samuelliquid21/CyDev-OS)** — Customized Linux distribution for Cybersecurity, Networking, and Development based on Fedora Workstation.
+- **[CyberSecurity-ServerTesting](https://github.com/samuelliquid21/CyberSecurity-ServerTesting)** — Server security testing, hardening, and backup project.
+
+---
+
 <div align="center">
   <sub><i>"Simplicity is the ultimate sophistication."</i> — Built with terminal vibes.</sub>
 </div>
