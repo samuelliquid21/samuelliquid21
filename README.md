@@ -71,6 +71,10 @@ Status   : Grinding code, ricing setups & building new stuff
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelliquid21&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
 </div>
 
+<div align="center">
+  <sub><b>Rank Guide:</b> <code>S</code> = sudo enjoyer · <code>A</code> = Arch btw · <code>B</code> = Bash addict · <code>C</code> = <b>C for Computer Science</b></sub>
+</div>
+
 ---
 
 <div align="center">
