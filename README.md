@@ -1,8 +1,10 @@
 <div align="center">
 
+<img src="./assets/glow-divider.svg" width="100%" alt="Glow Divider" />
 <img src="./assets/banner.gif" width="100%" alt="Sunset RX-7 Banner" />
+<img src="./assets/glow-divider.svg" width="100%" alt="Glow Divider" />
 
-<br/><br/>
+<br/>
 
 <!-- Typing SVG Header -->
 <a href="https://github.com/samuelliquid21">
