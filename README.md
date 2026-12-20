@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/banner.gif" width="100%" alt="Sunset RX-7 Banner" />
+
+<br/><br/>
+
 <!-- Typing SVG Header -->
 <a href="https://github.com/samuelliquid21">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&lines=samuelliquid21%40fedora:~%24+whoami;Linux+Ricing+(Hyprland+%2B+Niri)+%7C+Cyber+%7C+Coding;Building+Ideas+%26+Exploring+the+Terminal" alt="Typing SVG" />
